@@ -20,3 +20,5 @@ CPU     ID                    FUNCTION:NAME
   3    264                      ioctl:entry   dtrace                           
   0    560                     sysctl:entry   dtrace  
 ```
+
+## 将脚本文件添加到xcode构建目标target中
