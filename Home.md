@@ -14,7 +14,7 @@ syscall:::entry
 ```
 执行脚本文件：
 ```shell
-sudo dtrace -s syscall.d
+$ sudo dtrace -s syscall.d
 CPU     ID                    FUNCTION:NAME
   3    264                      ioctl:entry   dtrace                           
   3    264                      ioctl:entry   dtrace                           
